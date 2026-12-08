@@ -1,9 +1,15 @@
+
 def add_numbers(a, b):
     return a + b
 
-def greet(name):
-    return f"Hello, {name}! Welcome to DevSecOps."
+def subtract_numbers(a, b):
+    return a - b
+
+def multiply_numbers(a, b):
+    return a * b
 
 if __name__ == "__main__":
-    print(greet("Student"))
-    print("Addition result:", add_numbers(10, 20))
+    print("Welcome to DevSecOps CI/CD Lab")
+    print("Addition:", add_numbers(10, 20))
+    print("Subtraction:", subtract_numbers(20, 10))
+    print("Multiplication:", multiply_numbers(5, 4))
